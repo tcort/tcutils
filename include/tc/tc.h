@@ -21,7 +21,6 @@
 #ifndef TC_TC_H
 #define TC_TC_H
 
-#include <tc/adif.h>
 #include <tc/args.h>
 #include <tc/array.h>
 #include <tc/bbcode.h>

@@ -168,7 +168,6 @@ endforeach()
 
 ## Testing
 
-list(APPEND TESTS adif.check)
 list(APPEND TESTS array.check)
 list(APPEND TESTS ctype.check)
 list(APPEND TESTS errno.check)
